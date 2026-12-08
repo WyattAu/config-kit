@@ -1,10 +1,10 @@
 # config-kit
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Layered typed configuration for Rust: file → env → overrides with unknown-field denial, secret redaction, and hot reload. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [config-kit](https://docs.rs/config-kit): v?, 
+- [config-kit](https://docs.rs/config-kit): v1.0.1, Layered typed configuration for Rust: file → env → overrides with unknown-field denial, secret redaction, and hot reload
 
 ## Docs
 
