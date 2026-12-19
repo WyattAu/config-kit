@@ -7,6 +7,13 @@ all-features = true
 [advisories]
 version = 2
 yanked = "deny"
+ignore = [
+  # RUSTSEC-2024-0449: unsafe-libyaml unmaintained, pulled in by
+  # serde_yaml_ng. No safe upgrade exists. HOLD with review 2027-01-02;
+  # drop when serde_yaml_ng moves off unsafe-libyaml or a maintained
+  # YAML parser replaces it.
+  "RUSTSEC-2024-0449",
+]
 
 [licenses]
 version = 2
