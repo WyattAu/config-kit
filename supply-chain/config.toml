@@ -92,22 +92,6 @@ criteria = "safe-to-run"
 version = "4.1.0"
 criteria = "safe-to-deploy"
 
-[[exemptions.futures-core]]
-version = "0.3.34"
-criteria = "safe-to-run"
-
-[[exemptions.futures-task]]
-version = "0.3.34"
-criteria = "safe-to-run"
-
-[[exemptions.futures-util]]
-version = "0.3.34"
-criteria = "safe-to-run"
-
-[[exemptions.getrandom]]
-version = "0.4.3"
-criteria = "safe-to-run"
-
 [[exemptions.half]]
 version = "2.7.1"
 criteria = "safe-to-run"
@@ -173,10 +157,6 @@ version = "2.1.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.pin-project-lite]]
-version = "0.2.17"
-criteria = "safe-to-run"
-
-[[exemptions.pin-project-lite]]
 version = "0.2.19"
 criteria = "safe-to-run"
 
@@ -233,23 +213,11 @@ version = "1.0.6"
 criteria = "safe-to-deploy"
 
 [[exemptions.serde]]
-version = "1.0.229"
-criteria = "safe-to-deploy"
-
-[[exemptions.serde]]
 version = "1.0.230"
 criteria = "safe-to-deploy"
 
 [[exemptions.serde_core]]
-version = "1.0.229"
-criteria = "safe-to-deploy"
-
-[[exemptions.serde_core]]
 version = "1.0.230"
-criteria = "safe-to-deploy"
-
-[[exemptions.serde_derive]]
-version = "1.0.229"
 criteria = "safe-to-deploy"
 
 [[exemptions.serde_derive]]
@@ -258,10 +226,6 @@ criteria = "safe-to-deploy"
 
 [[exemptions.serde_ignored]]
 version = "0.1.14"
-criteria = "safe-to-deploy"
-
-[[exemptions.serde_json]]
-version = "1.0.151"
 criteria = "safe-to-deploy"
 
 [[exemptions.serde_json]]
